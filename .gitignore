@@ -1,0 +1,32 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+
+# 临时文件
+*.log
+*.tmp
+
+# 加密数据文件（不要上传到仓库）
+vault.dat
+*.vaultbak
+
+# 打包输出
+dist/
+out/
+
+# 压缩包（上传前已有的）
+windows-password-book-package.zip
+.trae-html-share-packages/

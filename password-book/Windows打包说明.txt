@@ -1,0 +1,57 @@
+本地密码本 Windows 版打包说明
+
+一、你最终会得到什么
+
+运行 build_windows_exe.bat 后，会生成：
+
+dist\本地密码本.exe
+
+这个 exe 可以双击打开，不需要再用浏览器。
+
+
+二、打包步骤
+
+1. 在 Windows 电脑上安装 Python 3。
+   下载地址：https://www.python.org/downloads/windows/
+
+2. 安装时一定要勾选：
+   Add Python to PATH
+
+3. 把这个 password-book 文件夹复制到 Windows 电脑。
+
+4. 双击运行：
+   build_windows_exe.bat
+
+5. 等待完成后，打开 dist 文件夹。
+
+6. 双击：
+   本地密码本.exe
+
+
+三、使用提醒
+
+1. 第一次打开会要求设置主密码。
+
+2. 主密码不会保存，忘记后无法恢复数据。
+
+3. 程序会在 exe 同一文件夹保存 vault.dat，这是加密后的密码本数据。
+
+4. 请同时保管好：
+   本地密码本.exe
+   vault.dat
+
+5. 如果要换电脑，请先在程序里导出备份。
+
+
+四、盲人使用快捷键
+
+Ctrl+N：新增记录
+Ctrl+F：进入搜索
+Ctrl+L：锁定
+Ctrl+Q：退出
+
+
+五、如果双击打包失败
+
+通常原因是 Python 没装好，或安装 Python 时没有勾选 Add Python to PATH。
+可以重新安装 Python，并勾选 Add Python to PATH 后再试。
